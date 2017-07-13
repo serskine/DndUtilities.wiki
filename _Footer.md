@@ -1,0 +1,1 @@
+This app is designed for personal use and is not intended for public distribution. If you are interested in becoming a beta tester for the app please contact [SoupThatIsThick](soupthatisthick@hotmail.com) via e-mail with a subject header or D&D UTILITIES BETA TESTER REQUEST. or something similar.
